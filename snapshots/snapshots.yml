@@ -1,0 +1,27 @@
+snapshots:
+  - name: customer_snapshot
+    relation: ref('silver_customer_dim')
+    config:
+      schema: gold
+      database: dbt-tutorial-dev
+      unique_key: customer_id
+      strategy: timestamp
+      updated_at: last_updated_timestamp
+
+  - name: driver_snapshot
+    relation: ref('silver_driver_dim')
+    config:
+      schema: gold
+      database: dbt-tutorial-dev
+      unique_key: driver_id
+      strategy: timestamp
+      updated_at: last_updated_timestamp
+
+  - name: vehicle_snapshot
+    relation: ref('silver_vehicle_dim')
+    config:
+      schema: gold
+      database: dbt-tutorial-dev
+      unique_key: vehicle_id
+      strategy: timestamp
+      updated_at: last_updated_timestamp

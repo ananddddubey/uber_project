@@ -1,0 +1,127 @@
+version: 2
+
+sources:
+  - name: uber_raw
+    database: dbt-tutorial-dev
+    schema: bronze
+    tables:
+      - name: customers
+        columns:
+          - name: customer_id
+            tests:
+              - unique
+              - not_null
+          - name: first_name
+            tests:
+              - not_null
+          - name: last_name
+            tests:
+              - not_null
+          - name: email
+            tests:
+              - not_null
+          - name: phone_number
+          - name: city
+          - name: signup_date
+          - name: last_updated_timestamp
+
+      - name: drivers
+        columns:
+          - name: driver_id
+            tests:
+              - unique
+              - not_null
+          - name: first_name
+            tests:
+              - not_null
+          - name: last_name
+            tests:
+              - not_null
+          - name: phone_number
+          - name: vehicle_id
+          - name: driver_rating
+          - name: city
+          - name: last_updated_timestamp
+
+      - name: locations
+        columns:
+          - name: location_id
+            tests:
+              - unique
+              - not_null
+          - name: city
+            tests:
+              - not_null
+          - name: state
+          - name: country
+          - name: latitude
+          - name: longitude
+          - name: last_updated_timestamp
+
+      - name: trips
+        columns:
+          - name: trip_id
+            tests:
+              - unique
+              - not_null
+          - name: driver_id
+            tests:
+              - not_null
+          - name: customer_id
+            tests:
+              - not_null
+          - name: vehicle_id
+            tests:
+              - not_null
+          - name: trip_start_time
+            tests:
+              - not_null
+          - name: trip_end_time
+          - name: start_location
+            tests:
+              - not_null
+          - name: end_location
+            tests:
+              - not_null
+          - name: distance_km
+          - name: fare_amount
+          - name: payment_method
+          - name: trip_status
+          - name: last_updated_timestamp
+
+      - name: payments
+        columns:
+          - name: payment_id
+            tests:
+              - unique
+              - not_null
+          - name: trip_id
+            tests:
+              - not_null
+          - name: customer_id
+            tests:
+              - not_null
+          - name: payment_method
+          - name: payment_status
+          - name: amount
+            tests:
+              - not_null
+          - name: transaction_time
+            tests:
+              - not_null
+          - name: last_updated_timestamp
+
+      - name: vehicles
+        columns:
+          - name: vehicle_id
+            tests:
+              - unique
+              - not_null
+          - name: license_plate
+            tests:
+              - not_null
+          - name: model
+          - name: make
+          - name: year
+          - name: vehicle_type
+          - name: last_updated_timestamp

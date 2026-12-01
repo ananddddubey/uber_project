@@ -1,0 +1,315 @@
+[0m12:22:35.139165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB72422120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB74C57ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB74C57B10>]}
+
+
+============================== 12:22:35.145891 | f5275d4a-a638-4722-aecf-82fd26cda710 ==============================
+[0m12:22:35.145891 [info ] [MainThread]: Running with dbt=1.12.5
+[0m12:22:35.146440 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\jidub\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\jidub\\OneDrive\\Documents\\internship\\biz tecno\\dbt_practice\\uber_project\\logs'}
+[0m12:22:35.563074 [info ] [MainThread]: dbt version: 1.12.5
+[0m12:22:35.563428 [info ] [MainThread]: python version: 3.13.1
+[0m12:22:35.563652 [info ] [MainThread]: python path: C:\Users\jidub\AppData\Local\Programs\Python\Python313\python.exe
+[0m12:22:35.563851 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m12:22:39.724260 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m12:22:39.725071 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m12:22:39.725625 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m12:22:42.319605 [info ] [MainThread]: Using profiles dir at C:\Users\jidub\.dbt
+[0m12:22:42.320065 [info ] [MainThread]: Using profiles.yml file at C:\Users\jidub\.dbt\profiles.yml
+[0m12:22:42.320325 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\dbt_project.yml
+[0m12:22:42.320550 [info ] [MainThread]: adapter type: databricks
+[0m12:22:42.320764 [info ] [MainThread]: adapter version: 1.12.6
+[0m12:22:42.460186 [info ] [MainThread]: Configuration:
+[0m12:22:42.460637 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:22:42.460931 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:22:42.461303 [info ] [MainThread]: Required dependencies:
+[0m12:22:42.461608 [debug] [MainThread]: Executing "git --help"
+[0m12:22:42.489430 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:22:42.489885 [debug] [MainThread]: STDERR: "b''"
+[0m12:22:42.490368 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:22:42.490653 [info ] [MainThread]: Connection:
+[0m12:22:42.490905 [info ] [MainThread]:   host: dbc-719f5f44-6b52.cloud.databricks.com
+[0m12:22:42.491114 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/84a870bb48781463
+[0m12:22:42.491335 [info ] [MainThread]:   catalog: dbt-tutorial-dev
+[0m12:22:42.491525 [info ] [MainThread]:   schema: uber_project
+[0m12:22:42.491964 [info ] [MainThread]: Registered adapter: databricks=1.12.6
+[0m12:22:45.167887 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m12:22:45.168243 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m12:22:46.757658 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m12:22:46.758024 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m12:22:46.758258 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.4.0 (supported)
+[0m12:22:46.758468 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.80.0 (supported)
+[0m12:22:46.758693 [debug] [MainThread]: Using databricks connection "debug"
+[0m12:22:46.758891 [debug] [MainThread]: On debug: select 1 as id
+[0m12:22:46.759075 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:22:47.887846 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: 
+[0m12:22:47.918636 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.0693955421447754/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m12:22:47.919133 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m12:22:47.919496 [debug] [MainThread]: On debug: No close available on handle
+[0m12:22:47.919776 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m12:22:47.920026 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:22:47.920242 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m12:22:47.921422 [debug] [MainThread]: Command `dbt debug` failed at 12:22:47.921306 after 12.97 seconds
+[0m12:22:47.921761 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB1059F950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB107D03B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB1061B8A0>]}
+[0m12:22:47.922079 [debug] [MainThread]: Flushing usage events
+[0m12:22:49.120160 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:23:04.705139 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239285A2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002392AE1FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002392AE1FB10>]}
+
+
+============================== 12:23:04.709809 | dbe7720a-be60-44f7-8316-5b17345b9493 ==============================
+[0m12:23:04.709809 [info ] [MainThread]: Running with dbt=1.12.5
+[0m12:23:04.710317 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\jidub\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt compile', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\jidub\\OneDrive\\Documents\\internship\\biz tecno\\dbt_practice\\uber_project\\logs'}
+[0m12:23:05.807104 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m12:23:05.807600 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m12:23:05.807924 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m12:23:07.228809 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'dbe7720a-be60-44f7-8316-5b17345b9493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023928DC0E90>]}
+[0m12:23:07.310555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'dbe7720a-be60-44f7-8316-5b17345b9493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023945383DF0>]}
+[0m12:23:07.311637 [info ] [MainThread]: Registered adapter: databricks=1.12.6
+[0m12:23:07.771490 [debug] [MainThread]: checksum: e713b91b14c6475af81d64711c12756be030ce54cc6d59cb80bed76ebc31b25c, vars: {}, profile: uber_project, target: dev, version: 1.12.5
+[0m12:23:07.772487 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m12:23:07.772836 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'dbe7720a-be60-44f7-8316-5b17345b9493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023945459850>]}
+[0m12:23:13.472696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'dbe7720a-be60-44f7-8316-5b17345b9493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023947320D70>]}
+[0m12:23:13.633481 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\manifest.json
+[0m12:23:13.652024 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\semantic_manifest.json
+[0m12:23:13.732484 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\osi_document.json
+[0m12:23:13.754788 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'dbe7720a-be60-44f7-8316-5b17345b9493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239470F7310>]}
+[0m12:23:13.755288 [info ] [MainThread]: Found 15 models, 6 seeds, 3 snapshots, 58 data tests, 6 sources, 777 macros
+[0m12:23:13.755650 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'dbe7720a-be60-44f7-8316-5b17345b9493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239485C0530>]}
+[0m12:23:13.759439 [info ] [MainThread]: 
+[0m12:23:13.759832 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m12:23:13.760100 [info ] [MainThread]: 
+[0m12:23:13.760593 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m12:23:13.760861 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m12:23:13.768443 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_dbt-tutorial-dev_silver) - Creating connection
+[0m12:23:13.768997 [debug] [ThreadPool]: Acquiring new databricks connection 'list_dbt-tutorial-dev_silver'
+[0m12:23:13.778150 [debug] [ThreadPool]: Using databricks connection "list_dbt-tutorial-dev_silver"
+[0m12:23:13.778523 [debug] [ThreadPool]: On list_dbt-tutorial-dev_silver: /* {"app": "dbt", "dbt_version": "1.12.5", "dbt_databricks_version": "1.12.6", "databricks_sql_connector_version": "4.4.0", "profile_name": "uber_project", "target_name": "dev", "invocation_id": "dbe7720a-be60-44f7-8316-5b17345b9493", "connection_name": "list_dbt-tutorial-dev_silver"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'dbt-tutorial-dev'
+  AND table_schema = 'silver'
+
+  
+[0m12:23:13.778832 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:23:16.192748 [error] [ThreadPool]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: 
+[0m12:23:16.223870 [error] [ThreadPool]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.0530402660369873/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m12:23:16.225663 [debug] [ThreadPool]: Databricks adapter: Exception while trying to execute query
+/* {"app": "dbt", "dbt_version": "1.12.5", "dbt_databricks_version": "1.12.6", "databricks_sql_connector_version": "4.4.0", "profile_name": "uber_project", "target_name": "dev", "invocation_id": "dbe7720a-be60-44f7-8316-5b17345b9493", "connection_name": "list_dbt-tutorial-dev_silver"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'dbt-tutorial-dev'
+  AND table_schema = 'silver'
+
+  
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m12:23:16.226068 [debug] [ThreadPool]: Databricks adapter: Exception while trying to execute query
+macro get_uc_tables
+: Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+[0m12:23:16.226505 [debug] [ThreadPool]: On list_dbt-tutorial-dev_silver: No close available on handle
+[0m12:23:16.227022 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_dbt-tutorial-dev_bronze) - Creating connection
+[0m12:23:16.227298 [debug] [ThreadPool]: Acquiring new databricks connection 'list_dbt-tutorial-dev_bronze'
+[0m12:23:16.228220 [debug] [ThreadPool]: Using databricks connection "list_dbt-tutorial-dev_bronze"
+[0m12:23:16.228542 [debug] [ThreadPool]: On list_dbt-tutorial-dev_bronze: /* {"app": "dbt", "dbt_version": "1.12.5", "dbt_databricks_version": "1.12.6", "databricks_sql_connector_version": "4.4.0", "profile_name": "uber_project", "target_name": "dev", "invocation_id": "dbe7720a-be60-44f7-8316-5b17345b9493", "connection_name": "list_dbt-tutorial-dev_bronze"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'dbt-tutorial-dev'
+  AND table_schema = 'bronze'
+
+  
+[0m12:23:16.228805 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:23:17.338754 [error] [ThreadPool]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: 
+[0m12:23:17.340074 [error] [ThreadPool]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.04140305519104/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m12:23:17.340766 [debug] [ThreadPool]: Databricks adapter: Exception while trying to execute query
+/* {"app": "dbt", "dbt_version": "1.12.5", "dbt_databricks_version": "1.12.6", "databricks_sql_connector_version": "4.4.0", "profile_name": "uber_project", "target_name": "dev", "invocation_id": "dbe7720a-be60-44f7-8316-5b17345b9493", "connection_name": "list_dbt-tutorial-dev_bronze"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'dbt-tutorial-dev'
+  AND table_schema = 'bronze'
+
+  
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m12:23:17.341298 [debug] [ThreadPool]: Databricks adapter: Exception while trying to execute query
+macro get_uc_tables
+: Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+[0m12:23:17.341692 [debug] [ThreadPool]: On list_dbt-tutorial-dev_bronze: No close available on handle
+[0m12:23:17.342213 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_dbt-tutorial-dev_gold) - Creating connection
+[0m12:23:17.342453 [debug] [ThreadPool]: Acquiring new databricks connection 'list_dbt-tutorial-dev_gold'
+[0m12:23:17.343150 [debug] [ThreadPool]: Using databricks connection "list_dbt-tutorial-dev_gold"
+[0m12:23:17.343401 [debug] [ThreadPool]: On list_dbt-tutorial-dev_gold: /* {"app": "dbt", "dbt_version": "1.12.5", "dbt_databricks_version": "1.12.6", "databricks_sql_connector_version": "4.4.0", "profile_name": "uber_project", "target_name": "dev", "invocation_id": "dbe7720a-be60-44f7-8316-5b17345b9493", "connection_name": "list_dbt-tutorial-dev_gold"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'dbt-tutorial-dev'
+  AND table_schema = 'gold'
+
+  
+[0m12:23:17.343612 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:23:18.397950 [error] [ThreadPool]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: 
+[0m12:23:18.398648 [error] [ThreadPool]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=0.9888768196105957/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m12:23:18.399354 [debug] [ThreadPool]: Databricks adapter: Exception while trying to execute query
+/* {"app": "dbt", "dbt_version": "1.12.5", "dbt_databricks_version": "1.12.6", "databricks_sql_connector_version": "4.4.0", "profile_name": "uber_project", "target_name": "dev", "invocation_id": "dbe7720a-be60-44f7-8316-5b17345b9493", "connection_name": "list_dbt-tutorial-dev_gold"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'dbt-tutorial-dev'
+  AND table_schema = 'gold'
+
+  
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m12:23:18.399686 [debug] [ThreadPool]: Databricks adapter: Exception while trying to execute query
+macro get_uc_tables
+: Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+[0m12:23:18.399940 [debug] [ThreadPool]: On list_dbt-tutorial-dev_gold: No close available on handle
+[0m12:23:18.400979 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Database Error
+  Database Error
+    Database Error
+      Error during request to server: : Invalid access token.. 
+[0m12:23:18.402051 [debug] [MainThread]: Command `dbt compile` failed at 12:23:18.401946 after 13.90 seconds
+[0m12:23:18.402363 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002392AD83890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023948491390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023948491650>]}
+[0m12:23:18.402671 [debug] [MainThread]: Flushing usage events
+[0m12:23:19.785873 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:23:29.877027 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F94B962120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F94E197ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F94E197B10>]}
+
+
+============================== 12:23:29.881912 | 54c16fa2-4c70-42cd-813a-b088b2d83d4d ==============================
+[0m12:23:29.881912 [info ] [MainThread]: Running with dbt=1.12.5
+[0m12:23:29.882489 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\jidub\\.dbt', 'invocation_command': 'dbt parse', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\jidub\\OneDrive\\Documents\\internship\\biz tecno\\dbt_practice\\uber_project\\logs'}
+[0m12:23:30.992141 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m12:23:30.992640 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m12:23:30.992996 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m12:23:32.212623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '54c16fa2-4c70-42cd-813a-b088b2d83d4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F94C180E90>]}
+[0m12:23:32.293449 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '54c16fa2-4c70-42cd-813a-b088b2d83d4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9686DBDF0>]}
+[0m12:23:32.294467 [info ] [MainThread]: Registered adapter: databricks=1.12.6
+[0m12:23:32.680411 [debug] [MainThread]: checksum: e713b91b14c6475af81d64711c12756be030ce54cc6d59cb80bed76ebc31b25c, vars: {}, profile: uber_project, target: dev, version: 1.12.5
+[0m12:23:32.922485 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:23:32.922869 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m12:23:32.923123 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:23:32.936468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '54c16fa2-4c70-42cd-813a-b088b2d83d4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F96A02FD50>]}
+[0m12:23:32.941287 [info ] [MainThread]: Performance info: C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\perf_info.json
+[0m12:23:33.164066 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\manifest.json
+[0m12:23:33.167531 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\semantic_manifest.json
+[0m12:23:33.204175 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\jidub\OneDrive\Documents\internship\biz tecno\dbt_practice\uber_project\target\osi_document.json
+[0m12:23:33.205310 [debug] [MainThread]: Command `dbt parse` succeeded at 12:23:33.205178 after 3.52 seconds
+[0m12:23:33.205691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F96878F110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F969F28140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F94E01BE70>]}
+[0m12:23:33.206063 [debug] [MainThread]: Flushing usage events
+[0m12:23:34.445246 [debug] [MainThread]: An error was encountered while trying to flush usage events

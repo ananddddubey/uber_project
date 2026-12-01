@@ -1,0 +1,141 @@
+version: 2
+
+models:
+  - name: bronze_customers
+    config:
+      materialized: view
+      schema: bronze
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+      - name: first_name
+        data_tests:
+          - not_null
+      - name: last_name
+        data_tests:
+          - not_null
+      - name: email
+        data_tests:
+          - not_null
+      - name: phone_number
+      - name: city
+      - name: signup_date
+      - name: last_updated_timestamp
+
+  - name: bronze_drivers
+    config:
+      materialized: view
+      schema: bronze
+    columns:
+      - name: driver_id
+        data_tests:
+          - unique
+          - not_null
+      - name: first_name
+        data_tests:
+          - not_null
+      - name: last_name
+        data_tests:
+          - not_null
+      - name: phone_number
+      - name: vehicle_id
+      - name: driver_rating
+      - name: city
+      - name: last_updated_timestamp
+
+  - name: bronze_vehicles
+    config:
+      materialized: view
+      schema: bronze
+    columns:
+      - name: vehicle_id
+        data_tests:
+          - unique
+          - not_null
+      - name: license_plate
+        data_tests:
+          - not_null
+      - name: model
+      - name: make
+      - name: year
+      - name: vehicle_type
+      - name: last_updated_timestamp
+
+  - name: bronze_locations
+    config:
+      materialized: view
+      schema: bronze
+    columns:
+      - name: location_id
+        data_tests:
+          - unique
+          - not_null
+      - name: city
+        data_tests:
+          - not_null
+      - name: state
+      - name: country
+      - name: latitude
+      - name: longitude
+      - name: last_updated_timestamp
+
+  - name: bronze_trips
+    config:
+      materialized: view
+      schema: bronze
+    columns:
+      - name: trip_id
+        data_tests:
+          - unique
+          - not_null
+      - name: driver_id
+        data_tests:
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+      - name: vehicle_id
+        data_tests:
+          - not_null
+      - name: trip_start_time
+        data_tests:
+          - not_null
+      - name: trip_end_time
+      - name: start_location
+        data_tests:
+          - not_null
+      - name: end_location
+        data_tests:
+          - not_null
+      - name: distance_km
+      - name: fare_amount
+      - name: payment_method
+      - name: trip_status
+      - name: last_updated_timestamp
+
+  - name: bronze_payments
+    config:
+      materialized: view
+      schema: bronze
+    columns:
+      - name: payment_id
+        data_tests:
+          - unique
+          - not_null
+      - name: trip_id
+        data_tests:
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+      - name: payment_method
+      - name: payment_status
+      - name: amount
+        data_tests:
+          - not_null
+      - name: transaction_time
+        data_tests:
+          - not_null
+      - name: last_updated_timestamp
